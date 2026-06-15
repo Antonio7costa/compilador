@@ -1,0 +1,6 @@
+int idade = 25;
+if (idade > ) {
+    print("maior");
+} else {
+    print("menor")
+}
