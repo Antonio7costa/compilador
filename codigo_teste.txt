@@ -1,6 +1,7 @@
-int idade = 25;
-if (idade > ) {
-    print("maior");
-} else {
-    print("menor")
+int x = 10;
+if (x > 5) {
+    int y = 20;
+    int x = 50;
 }
+int y = 30;
+print(x);
